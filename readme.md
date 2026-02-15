@@ -92,11 +92,11 @@ fornecidas por frameworks backend:
 
   Código   Significado
   -------- ---------------------------------------------
-  200      OK (dados retornados)
-  204      No Content (nenhum resultado encontrado)
-  400      Bad Request (parâmetro obrigatório ausente)
-  404      Route Not Found
-  500      Internal Server Error
+  - 200      OK (dados retornados)
+  - 204      No Content (nenhum resultado encontrado)
+  - 400      Bad Request (parâmetro obrigatório ausente)
+  - 404      Route Not Found
+  - 500      Internal Server Error
 
 ------------------------------------------------------------------------
 
@@ -127,7 +127,7 @@ npm install
 ### 5) Rodar o projeto
 
 ``` bash
-npm run dev
+npm run start:dev
 ```
 
 Servidor iniciará em:
